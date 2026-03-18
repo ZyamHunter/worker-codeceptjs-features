@@ -1,0 +1,21 @@
+{
+  "name": "worker-codeceptjs-features",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "npm run test:serial",
+    "test:serial": "npx codeceptjs run --features --steps",
+    "test:workers": "npx codeceptjs run-workers 4 --features --by pool --verbose",
+    "test:workers:profiles": "npx codeceptjs run-workers 1 profiles --features --by pool --verbose",
+    "test:workers:6": "npx codeceptjs run-workers 6 --features --by pool --verbose",
+    "pw:install": "npx playwright install chromium"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "Projeto CodeceptJS + Playwright com Gherkin features e workers",
+  "devDependencies": {
+    "codeceptjs": "^3.7.7",
+    "playwright": "^1.58.2"
+  }
+}
