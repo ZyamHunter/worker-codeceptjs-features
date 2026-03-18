@@ -8,6 +8,7 @@
     "test:workers": "npx codeceptjs run-workers 4 --features --by pool --verbose",
     "test:workers:profiles": "npx codeceptjs run-workers 1 profiles --features --by pool --verbose",
     "test:workers:6": "npx codeceptjs run-workers 6 --features --by pool --verbose",
+    "test:ci:serial": "npm run test:serial",
     "pw:install": "npx playwright install chromium"
   },
   "keywords": [],

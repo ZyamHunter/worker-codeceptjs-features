@@ -1,5 +1,7 @@
 ﻿# Worker CodeceptJS Features (Gherkin)
 
+[![E2E Features Pipeline](https://github.com/ZyamHunter/worker-codeceptjs-features/actions/workflows/e2e-features-pipeline.yml/badge.svg)](https://github.com/ZyamHunter/worker-codeceptjs-features/actions/workflows/e2e-features-pipeline.yml)
+
 Projeto irmao do `worker-codeceptjs`, com os mesmos 30 cenarios para o site:
 
 https://demoqa.com/
@@ -47,3 +49,15 @@ npm run test:workers:6
 - `features/*.feature`: 30 cenarios (1 por arquivo)
 - `step_definitions/steps.js`: passos reutilizaveis
 - `codecept.conf.js`: config do CodeceptJS
+
+## CI (GitHub Actions)
+
+Workflow:
+
+`.github/workflows/e2e-features-pipeline.yml`
+
+Inclui:
+- execucao automatica em `push` e `pull_request`
+- execucao manual com benchmark serial opcional
+- cache de `npm` e browsers do Playwright
+- upload de artifacts da pasta `output`
