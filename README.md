@@ -2,11 +2,9 @@
 
 [![E2E Features Pipeline](https://github.com/ZyamHunter/worker-codeceptjs-features/actions/workflows/e2e-features-pipeline.yml/badge.svg)](https://github.com/ZyamHunter/worker-codeceptjs-features/actions/workflows/e2e-features-pipeline.yml)
 
-Projeto irmao do `worker-codeceptjs`, com os mesmos 30 cenarios para o site:
-
 https://demoqa.com/
 
-Agora usando **Gherkin (.feature)** para executar com CodeceptJS + Playwright.
+Usando **Gherkin (.feature)** para executar com CodeceptJS + Playwright.
 
 ## Instalar
 
